@@ -75,6 +75,8 @@ Software Engineering Student & C# Developer
 
 GitHub: https://github.com/hafedalrazy73-wq
 
+LinkedIn : https://www.linkedin.com/in/hafed-al-razy-9352a33a7?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
 ---
 
 ⭐ If you like this project, don't forget to give it a star on GitHub.
